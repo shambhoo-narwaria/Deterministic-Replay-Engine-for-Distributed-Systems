@@ -1,0 +1,14 @@
+{
+  "name": "@replay-engine/core",
+  "version": "1.0.0",
+  "description": "Shared core utilities for the Deterministic Replay Engine — event schemas, Kafka producer/consumer, correlation middleware, and structured logging.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "uuid": "^9.0.0",
+    "winston": "^3.11.0"
+  }
+}
